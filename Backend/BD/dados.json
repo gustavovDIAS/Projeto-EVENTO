@@ -1,0 +1,30 @@
+[
+  {
+    "id": "7509af95-7223-4cb0-aeb6-c639554e87d6",
+    "data_evento": "2026-12-11",
+    "nome_evento": "Festa sanai",
+    "horario_evento": "09:40",
+    "modelo": "Fechado",
+    "local_evento": "Sesi",
+    "duracao": "900"
+  },
+  {
+    "id": "38a7ac6a-0cc4-44fd-a7ce-48ad8e73a3b0",
+    "data_evento": "2026-12-11",
+    "nome_evento": "Festa sanai",
+    "horario_evento": "09:40",
+    "modelo": "Fechado",
+    "local_evento": "Sesi",
+    "duracao": "900"
+  },
+  {
+    "id": "440e20fd-3736-4bc4-90d1-3fe9031c8397",
+    "data_evento": "2026-12-17",
+    "nome_evento": "Gustavo Dias",
+    "horario_evento": "14:00",
+    "estimativa_publico": "300",
+    "modelo": "Ar livre",
+    "local_evento": "Sesi",
+    "duracao": "900"
+  }
+]

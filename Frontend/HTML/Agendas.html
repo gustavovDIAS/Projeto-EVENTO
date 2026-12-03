@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="Pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convites Agenda</title>
+    <link rel="stylesheet" href="../CSS/Agendas.css"> 
+</head>
+<body>
+
+  <header class="cabecalho">
+    <a class="logo" href="#inicio" aria-label="Eventos - Início">
+      <span class="logo-principal">Eventos<span class="ponto">.</span></span>
+      <span class="logo-secundario">Organiza</span>
+    </a>
+
+    <nav class="menu">
+      <a href="#Instagram">Instagram</a>
+      <a href="#TikTok">TikTok</a>
+    </nav>
+  </header>
+
+    <section class="captacao" id="inscricao">
+      <div class="conteudo-captacao">
+        <p class="etiqueta">Convites Eventos</p>
+        <h2>Responsável pelo evento : </h2>
+        
+    <form action="http://localhost:3000/inscrever" method="post" class="formulario">
+            <div class="campo">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Digite o seu nome" required />
+            </div>
+            
+            <div class="campo">
+              <label for="E-mail">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="Digite seu email EX:(Festas@gmail.com)" required />
+            </div>
+
+            <div class="campo">
+              <label for="Telefone">Telefone</label>
+              <input type="text" id="telefone" name="telefone" placeholder="Digite seu Telefone " required />
+            </div>
+            
+            <button type="submit">Avançar</button>
+            </div>
+          </form>
+          </section>
+
+
+</body>
+</html>
