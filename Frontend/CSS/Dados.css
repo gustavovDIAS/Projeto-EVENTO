@@ -5,9 +5,12 @@
 
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
   color: #17191b;
   background-color: #f2f3f2;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 /* Cabeçalho */
@@ -17,6 +20,7 @@ body {
   align-items: center;
   padding: 18px 5%;
   background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
 }
 
 .logo {
@@ -37,6 +41,8 @@ body {
   margin-top: 4px;
   font-size: 9px;
   letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #62686a;
 }
 
 .ponto {
@@ -47,136 +53,104 @@ body {
   color: #333638;
   text-decoration: none;
   font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
 }
 
 .link-voltar:hover {
   color: #829f1e;
 }
 
-/* Conteúdo principal */
-.principal {
-  padding: 55px 5% 70px;
+/* Área do Formulário */
+.area-formulario {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 5%;
 }
-
-.introducao {
-  max-width: 650px;
-  margin: 0 auto 35px;
-  text-align: center;
-}
-
-.etiqueta {
-  color: #829f1e;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 3px;
-}
-
-.introducao h1 {
-  margin: 12px 0;
-  font-size: 34px;
-  font-weight: normal;
-}
-
-.introducao p {
-  color: #62686a;
-  line-height: 1.6;
-}
-
-/* Formulário */
-
 
 .formulario {
-  background-color: white;
+  background-color: #ffffff;
   width: 100%;
-  max-width: 400px;
-  padding: 35px;
-  border-radius: 10px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  max-width: 500px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e8eaea;
 }
 
-.formulario h1 {
+.formulario h2 {
   margin-top: 0;
-  margin-bottom: 8px;
+  margin-bottom: 28px;
   text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #17191b;
 }
 
-.formulario p {
-  text-align: center;
-  color: #777;
-  margin-bottom: 25px;
-}
-
+/* Campos do Formulário */
 .campo {
   margin-bottom: 18px;
 }
 
 .campo label {
-  display: block; /*faz o label ocupar a linha toda */
-  margin-bottom: 5px;
-  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333638;
 }
 
 .campo input,
 .campo select {
   width: 100%;
-  padding: 12px;
-  border-radius: 6px;
-  font-size: 16px;
-  border: 1px solid #ccc;
-
-}
-.campo input[type='radio'] {/* Isso aplica a estilização só no input do tipo radio */
-  width: auto;
-
-}
-
-.opcao{
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 8px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #17191b;
+  background-color: #fafafa;
+  border: 1px solid #d1d5db;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.campo input::placeholder {
+  color: #9ca3af;
+}
+
+/* Efeito ao clicar no campo */
+.campo input:focus,
+.campo select:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #829f1e;
+  box-shadow: 0 0 0 3px rgba(168, 200, 50, 0.2);
+}
+
+/* Estilização do Select */
+.campo select {
+  cursor: pointer;
+}
+
+/* Botão de Envio */
 .formulario button {
   width: 100%;
-  padding: 8px;
-  border-radius: 6px;
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 8px;
   border: none;
-  font-size: 18px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
   cursor: pointer;
-  background-color: #2563eb;
-  color: white;
-}
-
-.formulario input:focus{
-  border: 1px solid purple;
-  outline: none; /*Tira a borda padrão*/
-  box-shadow: 0px 0px 5px purple;
+  background-color: #17191b;
+  color: #ffffff;
+  transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
 .formulario button:hover {
-  background-color: #4d5463;
+  background-color: #829f1e;
 }
 
-.area-formulario{
-display: flex;
-justify-content: center;
-}
 
-/* ----------- */
-
-
-
-
-/* Rodapé */
-.rodape {
-  padding: 25px 5%;
-  background-color: #17191b;
-  color: #ffffff;
-  text-align: center;
-  font-size: 12px;
-}
-
-.rodape p {
-  margin: 6px 0;
-}
